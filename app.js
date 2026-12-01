@@ -1,8 +1,14 @@
-import { items, siteTitle, siteSubtitle } from "./items.js";
+
 import { firebaseConfig } from "./firebase-config.js";
 
+// Filled in by loadList() from lists/<name>.js, chosen by the ?list=<name> link
+let items = [];
+let siteTitle = "Christmas Wishlist";
+let siteSubtitle = "";
+let listId = "";
+
 const FIREBASE_VERSION = "10.14.1";
-const LOCAL_KEY = "wishlist-purchased-v1";
+let LOCAL_KEY = "wishlist-purchased-v1";
 const PLACEHOLDER =
   "data:image/svg+xml;utf8," +
   encodeURIComponent(
@@ -135,7 +141,7 @@ async function useFirebase() {
   const db = getDatabase(initializeApp(firebaseConfig));
 
   setPurchased = (id, value) => {
-    const itemRef = ref(db, `purchased/${id}`);
+    const itemRef = ref(db, `purchased/${listId}/${id}`);
     // Update the screen immediately; the database listener keeps everyone in sync.
     if (value) purchased[id] = true;
     else delete purchased[id];
@@ -144,7 +150,7 @@ async function useFirebase() {
   };
 
   onValue(
-    ref(db, "purchased"),
+    ref(db, `purchased/${listId}`),
     (snapshot) => {
       purchased = snapshot.val() || {};
       refresh();
@@ -157,7 +163,33 @@ async function useFirebase() {
 }
 
 // ---------- start ----------
+async function loadList() {
+  const raw = new URLSearchParams(location.search).get("list") || "";
+  const name = raw.toLowerCase().replace(/[^a-z0-9-]/g, "");
+  const emptyMsg = document.getElementById("empty");
+  if (!name) {
+    emptyMsg.textContent = "This link is missing a wishlist name. Please use the link you were given.";
+    emptyMsg.hidden = false;
+    return false;
+  }
+  try {
+    const mod = await import(`./lists/${name}.js`);
+    items = mod.items || [];
+    siteTitle = mod.siteTitle || siteTitle;
+    siteSubtitle = mod.siteSubtitle || "";
+    listId = name;
+    LOCAL_KEY = `wishlist-purchased-v1-${name}`;
+    return true;
+  } catch (error) {
+    console.error("Could not load list:", error);
+    emptyMsg.textContent = "Sorry, that wishlist couldn't be found. Please check the link.";
+    emptyMsg.hidden = false;
+    return false;
+  }
+}
+
 async function init() {
+  if (!(await loadList())) return;
   renderAll();
   const configured =
     firebaseConfig &&
