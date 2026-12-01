@@ -18,7 +18,7 @@ export const siteSubtitle = "Tap a card to see the item :)";
 
 export const items = [
   {
-    name: "Hollister gift card 2x $100 each",
+    name: "Hollister gift card $100",
     image: "https://img.hollisterco.com/is/image/anf/hco-2026-NovW1-M-GiftCard-LP.jpg",
     link: "https://www.hollisterco.com/shop/us/hidden-gift-cards",
   },
