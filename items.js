@@ -93,4 +93,30 @@ export const items = [
     name: "Venmo monies",
     image: "https://img.utdstc.com/icon/e85/42b/e8542b18623e46fd746f3c4e623d503aafd1acea0de7f8ba62f2deedc67552f3:600",
   },
+  {
+    name: "Coraline purse",
+    image: "https://cdn.media.amplience.net/s/hottopic/35144266_hi?$productMainDesktopRetina$&fmt=auto",
+    link: "https://www.hottopic.com/product/coraline-key-chain-glow-in-the-dark-shoulder-bag/35144267.html",
+  },
+  {
+    name: "Billie Eilish pants",
+    image: "https://cdn.media.amplience.net/s/hottopic/36592815_hi?$productMainDesktopRetina$&fmt=auto",
+    link: "https://www.hottopic.com/product/billie-eilish-blohsh-girls-jogger-sweatpants/36592815.html?_br_psugg_q=billie%20eilish",
+    size: "X-large"
+  },
+    {
+    name: "Steven Universe plush",
+    image: "https://youtooz.com/cdn/shop/files/73u6p4i5k2.png?v=1795809381",
+    link: "https://youtooz.com/products/blue-diamond-plush-9-inch",
+  },
+    {
+    name: "DBD plush",
+    image: "https://youtooz.com/cdn/shop/files/0000000000_5d7b597a-0114-4d95-ace3-15f4a1ffee2e.png?v=1747434779",
+    link: "https://youtooz.com/products/the-huntress-plush-9-inch",
+  },
+    {
+    name: "Skullpanda My Little Pony blind box",
+    image: "https://prod-global-biz.popmart.com/globalAdmin/1785307849197_c4ca4238a0b923820dcc509a6f75849b.jpg?x-oss-process=image/resize,w_1600/quality,q_90/format,avif",
+    link: "https://www.popmart.com/us/products/5812/skullpanda-×-my-little-pony-series-plush-doll-pendant",
+  }
 ]
