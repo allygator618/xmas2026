@@ -21,6 +21,7 @@ export const items = [
     name: "Fiona mug",
     image: "https://cdn.media.amplience.net/s/hottopic/36965339_hi?$productMainDesktopRetina$&fmt=auto",
     link: "https://www.boxlunch.com/product/dreamworks-shrek-fiona-figural-mug-with-stirrer/36965344.html",
+    special: "😉",
   },
     {
     name: "Ariana Grande perfume",
@@ -50,7 +51,8 @@ export const items = [
     name: "Lord Farquaad shirt",
     image: "https://cdn.media.amplience.net/s/hottopic/30901590_hi?$productMainDesktopRetina$&fmt=auto",
     link: "https://www.boxlunch.com/product/shrek-lord-farquaad-retro-multi-portrait-t-shirt---boxlunch-exclusive/30901590.html",
-      size: "Large"
+    size: "Large",
+    special: "😉",
   },
   {
     name: "Cheetah print slippers",
