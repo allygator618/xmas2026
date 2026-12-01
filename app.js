@@ -41,6 +41,14 @@ function buildCard(item, id) {
   badge.className = "badge";
   badge.textContent = "Purchased ✓";
 
+  if (item.special) {
+    const specialBadge = document.createElement("span");
+    specialBadge.className = "special-badge";
+    specialBadge.textContent = item.special;
+    specialBadge.setAttribute("aria-label", "Special item");
+    card.appendChild(specialBadge);
+  }
+
   const link = document.createElement("a");
   link.className = "card-link";
   link.href = item.link;

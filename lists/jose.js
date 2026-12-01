@@ -66,11 +66,13 @@ export const items = [
     name: "Shrek mug",
     image: "https://cdn.media.amplience.net/s/hottopic/36965340_hi?$productMainDesktopRetina$&fmt=auto",
     link: "https://www.boxlunch.com/product/dreamworks-shrek-figural-mug-with-stirrer/36965345.html",
+    special: "😉",
   },
   {
     name: "Gingy shirt",
     image: "https://cdn.media.amplience.net/s/hottopic/32943923_hi?$productMainDesktopRetina$&fmt=auto",
     link: "https://www.boxlunch.com/product/shrek-not-my-gumdrop-buttons-t-shirt/32943923.html",
     size: "3XL",
+    special: "😉",
   }
 ]
