@@ -72,7 +72,7 @@ export const items = [
     name: "Gingy shirt",
     image: "https://cdn.media.amplience.net/s/hottopic/32943923_hi?$productMainDesktopRetina$&fmt=auto",
     link: "https://www.boxlunch.com/product/shrek-not-my-gumdrop-buttons-t-shirt/32943923.html",
-    size: "3XL",
+    size: "2XL",
     special: "😉",
   }
 ]
